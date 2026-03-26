@@ -1,0 +1,13 @@
+fogsim
+fogsim.exe
+nbproject
+.cproject
+.project
+parameters
+^Debug$
+\.orig$
+\.o$
+*.o
+testParameters.out
+testParameters.out.hops_hist
+testParameters.out.lat_hist
